@@ -4,175 +4,165 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Lumen Sophia: The Road of Lanterns</title>
-<meta name="description" content="A factory game with no enemy and no clock. Build machines that run themselves, mend the towers of a vanished people, and find out why their lanterns went out.">
+<meta name="description" content="A relaxing factory-building game. Gather, build, automate, and light up a beautiful lost world.">
 <meta property="og:title" content="Lumen Sophia: The Road of Lanterns">
-<meta property="og:description" content="The road went dark. Bring back the light. A factory game with no enemy and no clock.">
+<meta property="og:description" content="A relaxing factory-building game. Gather, build, automate, and light up a beautiful lost world.">
 <meta property="og:image" content="https://lightlogicstudios.com/lumen-sophia/img/share.jpg">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="img/favicon.png">
 <style>
-:root{--night:#0d1530;--deep:#121a3a;--panel:#19244e;--line:#313e78;--gold:#e9b949;--gold2:#f6d98a;--ink:#f3ecdb;--soft:#b9bfd6}
+:root{--night:#0d1530;--deep:#121a3a;--panel:#19244e;--line:#313e78;--gold:#e9b949;--gold2:#f6d98a;--ink:#f5efe0;--soft:#bcc2d8}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--night);color:var(--ink);font-family:Georgia,"Iowan Old Style","Palatino Linotype",Palatino,serif;line-height:1.65;font-size:18px;-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--night);color:var(--ink);font-family:"Segoe UI","Trebuchet MS",system-ui,-apple-system,Roboto,sans-serif;line-height:1.6;font-size:18px;-webkit-font-smoothing:antialiased}
 a{color:var(--gold2)}
 img{max-width:100%;height:auto;display:block}
-.wrap{max-width:1080px;margin:0 auto;padding:0 28px}
-.sans{font-family:"Trebuchet MS","Segoe UI",system-ui,sans-serif}
-.eyebrow{font-family:"Trebuchet MS","Segoe UI",system-ui,sans-serif;letter-spacing:.3em;text-transform:uppercase;font-size:12.5px;color:var(--gold);margin:0 0 14px}
-h1,h2,h3{font-weight:400;margin:0;line-height:1.15}
-header.hero{text-align:center;padding:60px 0 0;background:radial-gradient(ellipse 75% 60% at 50% 34%,#2a3672 0%,var(--night) 72%)}
-.emblem{width:120px;height:120px;margin:0 auto 22px;filter:drop-shadow(0 0 28px rgba(233,185,73,.35))}
-h1{font-size:clamp(36px,6.2vw,66px);letter-spacing:.005em}
-h1 em{display:block;color:var(--gold2)}
-.lead{max-width:620px;margin:24px auto 0;color:var(--soft);font-size:clamp(18px,2.2vw,21px)}
-.cta{margin:30px 0 0;display:flex;gap:16px;justify-content:center;align-items:center;flex-wrap:wrap}
-.btn{display:inline-block;background:var(--gold);color:#1b1608;text-decoration:none;font-family:"Trebuchet MS","Segoe UI",system-ui,sans-serif;font-weight:700;letter-spacing:.03em;padding:13px 26px;border-radius:10px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 28px}
+h1,h2,h3{font-family:Georgia,"Palatino Linotype",Palatino,serif;font-weight:400;margin:0;line-height:1.15}
+nav{position:absolute;top:0;left:0;right:0;z-index:2}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:20px;padding-bottom:20px}
+nav a{color:var(--ink);text-decoration:none;font-size:15px;margin-left:26px;opacity:.9}
+nav a:hover{color:var(--gold2)}
+nav .brand{margin:0;font-family:Georgia,serif;font-size:17px;letter-spacing:.04em}
+header.hero{position:relative;text-align:center;padding:120px 0 150px;background:linear-gradient(180deg,rgba(13,21,48,.35) 0%,rgba(13,21,48,.55) 55%,var(--night) 100%),url(img/sky.jpg) center top/cover no-repeat}
+.emblem{width:128px;height:128px;margin:0 auto 20px;filter:drop-shadow(0 0 30px rgba(233,185,73,.45))}
+h1{font-size:clamp(40px,7vw,76px);text-shadow:0 2px 24px rgba(0,0,0,.6)}
+h1 small{display:block;font-size:.42em;color:var(--gold2);font-style:italic;margin-top:8px;letter-spacing:.02em}
+.tagline{font-size:clamp(20px,2.6vw,26px);margin:26px auto 0;max-width:640px;text-shadow:0 1px 12px rgba(0,0,0,.7)}
+.btn{display:inline-block;background:var(--gold);color:#1b1608;text-decoration:none;font-weight:700;padding:15px 30px;border-radius:10px;font-size:17px}
 .btn:hover,.btn:focus{background:var(--gold2)}
-.tag{font-family:"Trebuchet MS","Segoe UI",system-ui,sans-serif;font-size:13.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--soft)}
-.shot{margin:52px auto 0;max-width:1080px;padding:0 28px}
-.shot img{width:100%;border-radius:14px;border:1px solid var(--line);box-shadow:0 30px 80px rgba(0,0,0,.55),0 0 0 6px rgba(25,36,78,.6)}
-.shot p{font-size:14px;color:var(--soft);font-style:italic;margin:12px 0 0}
-section{padding:96px 0 0}
-.head{max-width:680px;margin:0 auto 40px;text-align:center}
-.head h2{font-size:clamp(27px,3.6vw,38px)}
-.head p{color:var(--soft);margin:16px 0 0}
-.name{display:grid;grid-template-columns:1fr auto 1fr;gap:34px;align-items:center;max-width:820px;margin:0 auto}
-.name div{text-align:center}
-.name b{display:block;font-weight:400;font-size:clamp(30px,4.4vw,46px);color:var(--gold2);font-style:italic}
-.name span{display:block;margin-top:4px;color:var(--soft);font-family:"Trebuchet MS","Segoe UI",system-ui,sans-serif;font-size:13.5px;letter-spacing:.22em;text-transform:uppercase}
-.name i{width:1px;height:64px;background:var(--line)}
-.after{max-width:600px;margin:30px auto 0;text-align:center;color:var(--soft)}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:30px 26px 28px;display:flex;flex-direction:column}
-.card .n{font-family:"Trebuchet MS","Segoe UI",system-ui,sans-serif;font-size:13px;letter-spacing:.2em;color:var(--gold);margin:0 0 12px}
-.card h3{font-size:23px;margin:0 0 12px}
-.card p{margin:0;color:var(--soft);font-size:16.5px}
-.gems{background:linear-gradient(180deg,var(--deep),var(--night));border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:84px 0;margin-top:96px}
-.gems .head{margin-bottom:44px}
-.row{display:grid;grid-template-columns:repeat(9,1fr);gap:10px;max-width:980px;margin:0 auto;padding:0;list-style:none}
+.hero .btn{margin-top:32px}
+.plat{margin:18px 0 0;font-size:14.5px;color:var(--soft);letter-spacing:.08em;text-transform:uppercase}
+section{padding:90px 0 0}
+.center{text-align:center;max-width:720px;margin:0 auto}
+h2{font-size:clamp(28px,3.8vw,40px)}
+.center p{color:var(--soft);margin:18px 0 0;font-size:19px}
+.feat{display:grid;grid-template-columns:1.15fr 1fr;gap:54px;align-items:center;margin-top:76px}
+.feat.rev .pic{order:2}
+.feat img{border-radius:14px;border:1px solid var(--line);box-shadow:0 24px 60px rgba(0,0,0,.5)}
+.feat h3{font-size:clamp(25px,3vw,32px);margin-bottom:14px}
+.feat p{color:var(--soft);margin:0 0 14px}
+.feat ul{margin:0;padding:0;list-style:none}
+.feat li{position:relative;padding:0 0 8px 26px;color:var(--ink);font-size:17px}
+.feat li:before{content:"";position:absolute;left:3px;top:.6em;width:8px;height:8px;background:var(--gold);transform:rotate(45deg)}
+.gems{background:var(--deep);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:80px 0;margin-top:90px}
+.row{display:grid;grid-template-columns:repeat(9,1fr);gap:10px;max-width:940px;margin:44px auto 0;padding:0;list-style:none}
 .row li{text-align:center}
-.row img{width:76px;height:76px;margin:0 auto 10px}
-.row span{font-family:"Trebuchet MS","Segoe UI",system-ui,sans-serif;font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--soft)}
-.quiet{max-width:560px;margin:44px auto 0;text-align:center;color:var(--soft);font-style:italic}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start;max-width:920px;margin:0 auto}
-.two h2{font-size:clamp(26px,3.2vw,34px);margin-bottom:22px}
-.list{list-style:none;margin:0;padding:0}
-.list li{position:relative;padding:0 0 16px 30px;color:var(--soft)}
-.list li:before{content:"";position:absolute;left:4px;top:.62em;width:9px;height:9px;background:var(--gold);transform:rotate(45deg)}
-.list li b{color:var(--ink);font-weight:400}
-.news{max-width:640px;margin:0 auto;text-align:center;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:40px 30px}
-.news h2{font-size:clamp(26px,3.2vw,34px)}
-.news p{color:var(--soft);margin:16px 0 24px}
+.row img{width:64px;height:64px;margin:0 auto 10px}
+.row span{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--soft)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:44px}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:26px 22px;text-align:center}
+.box b{display:block;font-family:Georgia,serif;font-weight:400;font-size:21px;color:var(--gold2);margin-bottom:8px}
+.box span{color:var(--soft);font-size:16px}
+.news{max-width:660px;margin:0 auto;text-align:center;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:44px 30px}
+.news p{color:var(--soft);margin:16px 0 26px}
 .small{font-size:14px;color:var(--soft);margin:16px 0 0!important}
-footer{margin-top:96px;border-top:1px solid var(--line);padding:30px 0 44px;text-align:center;font-size:14.5px;color:var(--soft);font-family:"Trebuchet MS","Segoe UI",system-ui,sans-serif}
+.wip{text-align:center;color:var(--soft);font-size:14px;margin:26px 0 0}
+footer{margin-top:96px;border-top:1px solid var(--line);padding:30px 0 44px;text-align:center;font-size:14.5px;color:var(--soft)}
 footer a{margin:0 8px}
-@media (max-width:860px){.cards{grid-template-columns:1fr}.two{grid-template-columns:1fr;gap:44px}.row{grid-template-columns:repeat(3,1fr);gap:26px 10px;max-width:380px}section{padding-top:72px}.gems{margin-top:72px;padding:64px 0}.name{gap:20px}}
+@media (max-width:860px){.feat{grid-template-columns:1fr;gap:26px;margin-top:56px}.feat.rev .pic{order:0}.grid{grid-template-columns:1fr 1fr}.row{grid-template-columns:repeat(3,1fr);gap:24px 10px;max-width:360px}section{padding-top:68px}.gems{margin-top:68px;padding:60px 0}header.hero{padding:96px 0 100px}nav a{margin-left:16px;font-size:14px}nav .brand{display:none}}
 </style>
 </head>
 <body>
 
+<nav><div class="wrap"><a class="brand" href="../">Light Logic Studios</a><div><a href="#features">Features</a><a href="#gems">Gems</a><a href="#news">Get notified</a></div></div></nav>
+
 <header class="hero">
   <div class="wrap">
-    <img class="emblem" src="img/emblem.png" alt="" width="120" height="120">
-    <p class="eyebrow">Lumen Sophia · The Road of Lanterns</p>
-    <h1>The road went dark. <em>Bring back the light.</em></h1>
-    <p class="lead">A factory game with no enemy and no clock. Build machines that run themselves, mend the towers of a vanished people, and find out why their lanterns went out.</p>
-    <div class="cta"><a class="btn" href="#news">Tell me when it's out</a><span class="tag">In development · Android &amp; PC</span></div>
-  </div>
-  <div class="shot">
-    <img src="img/hearth.jpg" alt="A small settlement at night: a lit hearth, wooden workshops and a rail line winding through a meadow to a quarry." width="1600" height="1091">
-    <p>Work in progress. Minute twenty: the first hearth is lit and the first rail is running.</p>
+    <img class="emblem" src="img/emblem.png" alt="" width="128" height="128">
+    <h1>Lumen Sophia <small>The Road of Lanterns</small></h1>
+    <p class="tagline">Build. Automate. Light up a lost world.</p>
+    <a class="btn" href="#news">Get notified at launch</a>
+    <p class="plat">Coming to Android and PC</p>
   </div>
 </header>
 
 <main>
-<section>
+<section style="padding-top:20px">
   <div class="wrap">
-    <div class="head">
-      <p class="eyebrow">The game</p>
-      <h2>Build something that works. Then watch it work.</h2>
-      <p>It starts with one hearth and an armful of wood. An hour later, wagons roll past you on rails you laid, feeding workshops you placed, and none of it needs you any more.</p>
-    </div>
-    <div class="cards">
-      <div class="card">
-        <p class="n">01</p>
-        <h3>Your factory, your way</h3>
-        <p>Rails, wagons, hatches, machines. No single right layout and no forced order. Messy and working beats tidy and stuck, and you can always rebuild.</p>
-      </div>
-      <div class="card">
-        <p class="n">02</p>
-        <h3>A world that answers</h3>
-        <p>Every tower you mend throws its light across the land and opens the road further: green valleys, then a desert ruled by four lights.</p>
-      </div>
-      <div class="card">
-        <p class="n">03</p>
-        <h3>A mystery nobody explains</h3>
-        <p>Someone built this road and then left. No one tells you why. The clues are in ruins off the path and behind doors that stay shut.</p>
-      </div>
+    <div class="center">
+      <h2>A relaxing factory-building game</h2>
+      <p>Gather wood and stone, build workshops, and connect them with rails and wagons until your whole factory runs by itself. Use what you make to relight the ancient lanterns and open the road to new lands.</p>
     </div>
   </div>
 </section>
 
-<section>
+<section id="features" style="padding-top:0">
   <div class="wrap">
-    <div class="head">
-      <p class="eyebrow">The name</p>
-      <h2>Two old words</h2>
+    <div class="feat">
+      <div class="pic"><img src="img/rails.jpg" alt="A quarry linked by a curving rail line to a lit beacon and a stone tower." width="1284" height="687"></div>
+      <div>
+        <h3>Build and automate</h3>
+        <p>Start small and grow a factory that works on its own.</p>
+        <ul>
+          <li>Lay rails and send wagons between your buildings</li>
+          <li>Turn raw materials into parts, glass, metal and more</li>
+          <li>Upgrade machines and unlock new ones through research</li>
+          <li>Design every layout the way you want</li>
+        </ul>
+      </div>
     </div>
-    <div class="name">
-      <div><b>Lumen</b><span>Light</span></div>
-      <i></i>
-      <div><b>Sophia</b><span>Wisdom</span></div>
+
+    <div class="feat rev">
+      <div class="pic"><img src="img/falls.jpg" alt="A waterfall pouring from a cliff into a river that runs through a flowered meadow with pine trees." width="1284" height="684"></div>
+      <div>
+        <h3>Explore a beautiful world</h3>
+        <p>Every region looks different and plays differently.</p>
+        <ul>
+          <li>Green valleys, waterfalls, a vast desert and more</li>
+          <li>New resources and new challenges in each region</li>
+          <li>Wildlife, starry night skies and hidden places</li>
+          <li>Play from above or walk around in third person</li>
+        </ul>
+      </div>
     </div>
-    <p class="after">The builders of the road seem to have thought the two belonged together. As you relight their lanterns, you begin to see why.</p>
+
+    <div class="feat">
+      <div class="pic"><img src="img/workshops.jpg" alt="Wooden workshops and stacked logs around a glowing beacon at night." width="1284" height="687"></div>
+      <div>
+        <h3>Discover its secrets</h3>
+        <p>The lanterns went out long ago. Find out what happened.</p>
+        <ul>
+          <li>Restore ancient towers and ruins</li>
+          <li>Find hidden gems and mysterious lights</li>
+          <li>Protect your lights from the shadows that dim them</li>
+          <li>A story told through the world, not through long texts</li>
+        </ul>
+      </div>
+    </div>
+    <p class="wip">Screenshots from a game still in development.</p>
   </div>
 </section>
 
-<div class="gems">
+<div class="gems" id="gems">
   <div class="wrap">
-    <div class="head">
-      <p class="eyebrow">What the road keeps</p>
-      <h2>Gems that each hold one saying</h2>
-      <p>Hidden along the way are gems the builders left behind. Each keeps a single line: something people have been repeating to one another for a very long time, because it turned out to be true.</p>
+    <div class="center">
+      <h2>Collect gems of wisdom</h2>
+      <p>“Lumen” means light. “Sophia” means wisdom. Every gem you find carries a short saying from the great thinkers of history. Collect them all in your Book of Gems.</p>
     </div>
     <ul class="row">
-      <li><img src="img/gem_wonder.png" alt="" width="76" height="76"><span>Wonder</span></li>
-      <li><img src="img/gem_truth.png" alt="" width="76" height="76"><span>Truth</span></li>
-      <li><img src="img/gem_goodness.png" alt="" width="76" height="76"><span>Goodness</span></li>
-      <li><img src="img/gem_beauty.png" alt="" width="76" height="76"><span>Beauty</span></li>
-      <li><img src="img/gem_unity.png" alt="" width="76" height="76"><span>Unity</span></li>
-      <li><img src="img/gem_prudence.png" alt="" width="76" height="76"><span>Prudence</span></li>
-      <li><img src="img/gem_justice.png" alt="" width="76" height="76"><span>Justice</span></li>
-      <li><img src="img/gem_fortitude.png" alt="" width="76" height="76"><span>Fortitude</span></li>
-      <li><img src="img/gem_temperance.png" alt="" width="76" height="76"><span>Temperance</span></li>
+        <li><img src="img/gem_wonder.png" alt="" width="64" height="64"><span>Wonder</span></li>
+        <li><img src="img/gem_truth.png" alt="" width="64" height="64"><span>Truth</span></li>
+        <li><img src="img/gem_goodness.png" alt="" width="64" height="64"><span>Goodness</span></li>
+        <li><img src="img/gem_beauty.png" alt="" width="64" height="64"><span>Beauty</span></li>
+        <li><img src="img/gem_unity.png" alt="" width="64" height="64"><span>Unity</span></li>
+        <li><img src="img/gem_prudence.png" alt="" width="64" height="64"><span>Prudence</span></li>
+        <li><img src="img/gem_justice.png" alt="" width="64" height="64"><span>Justice</span></li>
+        <li><img src="img/gem_fortitude.png" alt="" width="64" height="64"><span>Fortitude</span></li>
+        <li><img src="img/gem_temperance.png" alt="" width="64" height="64"><span>Temperance</span></li>
     </ul>
-    <p class="quiet">You never have to stop and read one. Most players do.</p>
   </div>
 </div>
 
 <section>
   <div class="wrap">
-    <div class="two">
-      <div>
-        <h2>Made for you if</h2>
-        <ul class="list">
-          <li>you love the <b>“one more hour”</b> of factory games, but want one you can play to rest;</li>
-          <li>you would rather <b>restore a place</b> than strip it;</li>
-          <li>you like a game that <b>trusts you</b> to notice things without an arrow pointing at them;</li>
-          <li>you want a game that leaves you <b>calmer</b> than it found you.</li>
-        </ul>
-      </div>
-      <div>
-        <h2>What is not in it</h2>
-        <ul class="list">
-          <li><b>No fighting</b>, no hunger, nothing to fear.</li>
-          <li><b>No timers</b> pressing on you.</li>
-          <li><b>No ads</b> and no in-game shop: you pay once.</li>
-          <li><b>No connection needed</b>, and nothing about you is collected.</li>
-        </ul>
-      </div>
+    <div class="center"><h2>Made to be enjoyed</h2></div>
+    <div class="grid">
+      <div class="box"><b>Relaxing</b><span>Play at your own pace, for ten minutes or for hours.</span></div>
+      <div class="box"><b>Buy once</b><span>No ads. No in-app purchases.</span></div>
+      <div class="box"><b>Offline</b><span>No account and no internet connection needed.</span></div>
+      <div class="box"><b>14 languages</b><span>And suitable for all ages.</span></div>
     </div>
   </div>
 </section>
@@ -180,10 +170,9 @@ footer a{margin:0 8px}
 <section id="news">
   <div class="wrap">
     <div class="news">
-      <p class="eyebrow">In development</p>
-      <h2>One e-mail, on launch day</h2>
-      <p>The game is being built by a very small studio. Write us one line and you get exactly one message: the day you can play it. It will come in 14 languages, on phone, tablet and PC.</p>
-      <a class="btn" href="mailto:lightlogicstudiosofficial@gmail.com?subject=Lumen%20Sophia%3A%20tell%20me%20when%20it%20is%20out">Tell me when it's out</a>
+      <h2>Get notified at launch</h2>
+      <p>Send us an e-mail and we will write to you once, on the day the game comes out.</p>
+      <a class="btn" href="mailto:lightlogicstudiosofficial@gmail.com?subject=Lumen%20Sophia%3A%20notify%20me%20at%20launch">Notify me</a>
       <p class="small">lightlogicstudiosofficial@gmail.com</p>
     </div>
   </div>
