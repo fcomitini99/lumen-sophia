@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lumen Sophia: The Road of Lanterns</title>
+<meta name="description" content="A calm game of building and light. Relight an ancient road, lantern by lantern, and bring a forgotten world back to life.">
+<meta property="og:title" content="Lumen Sophia: The Road of Lanterns">
+<meta property="og:description" content="A calm game of building and light. Relight an ancient road, lantern by lantern.">
+<meta property="og:image" content="https://lightlogicstudios.com/lumen-sophia/img/share.jpg">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/favicon.png">
+<style>
+:root{--night:#0d1530;--deep:#141d3f;--panel:#1a2550;--line:#33407a;--gold:#e9b949;--gold2:#f6d98a;--ink:#f1ead8;--soft:#b9bfd6}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--night);color:var(--ink);font-family:Georgia,"Iowan Old Style","Palatino Linotype",Palatino,serif;line-height:1.65;font-size:18px;-webkit-font-smoothing:antialiased}
+a{color:var(--gold2)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+header.hero{position:relative;text-align:center;padding:64px 0 0;background:radial-gradient(ellipse 70% 55% at 50% 38%,#2a3672 0%,var(--night) 70%)}
+.emblem{width:132px;height:132px;display:block;margin:0 auto 22px;filter:drop-shadow(0 0 28px rgba(233,185,73,.35))}
+.over{font-family:"Trebuchet MS","Segoe UI",sans-serif;letter-spacing:.34em;text-transform:uppercase;font-size:13px;color:var(--gold);margin:0 0 10px}
+h1{font-size:clamp(34px,6.4vw,64px);line-height:1.08;margin:0;font-weight:400;letter-spacing:.01em}
+h1 span{display:block;font-size:.52em;color:var(--gold2);font-style:italic;margin-top:10px}
+.lead{max-width:640px;margin:26px auto 0;color:var(--soft);font-size:clamp(18px,2.3vw,21px)}
+.pill{display:inline-block;margin:30px 0 0;padding:10px 22px;border:1px solid var(--gold);border-radius:999px;color:var(--gold2);font-family:"Trebuchet MS","Segoe UI",sans-serif;font-size:14px;letter-spacing:.12em;text-transform:uppercase}
+.shot{margin:54px auto 0;max-width:1040px;padding:0 24px}
+.shot img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line);box-shadow:0 30px 80px rgba(0,0,0,.55),0 0 0 6px rgba(26,37,80,.6)}
+.shot p{font-size:14px;color:var(--soft);font-style:italic;margin:12px 0 0;text-align:center}
+section{padding:84px 0 0}
+h2{font-weight:400;font-size:clamp(26px,3.6vw,36px);margin:0 0 18px;text-align:center}
+h2:after{content:"";display:block;width:54px;height:2px;background:var(--gold);margin:16px auto 0}
+.story{max-width:660px;margin:0 auto;text-align:center;color:var(--soft)}
+.story p{margin:0 0 18px}
+.story em{color:var(--ink)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:34px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:26px 24px 24px;position:relative}
+.card:before{content:"";position:absolute;left:24px;top:0;width:38px;height:3px;background:var(--gold);border-radius:0 0 3px 3px}
+.card h3{font-weight:400;font-size:22px;margin:6px 0 10px;color:var(--gold2)}
+.card p{margin:0;color:var(--soft);font-size:16.5px}
+.facts{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 14px;margin:34px auto 0;padding:0;list-style:none;max-width:820px}
+.facts li{border:1px solid var(--line);background:var(--deep);border-radius:999px;padding:8px 18px;font-family:"Trebuchet MS","Segoe UI",sans-serif;font-size:15px;color:var(--ink)}
+.news{max-width:620px;margin:0 auto;text-align:center;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:34px 28px}
+.news p{color:var(--soft);margin:0 0 20px}
+.btn{display:inline-block;background:var(--gold);color:#1b1608;text-decoration:none;font-family:"Trebuchet MS","Segoe UI",sans-serif;font-weight:700;letter-spacing:.04em;padding:13px 26px;border-radius:10px}
+.btn:hover,.btn:focus{background:var(--gold2)}
+.small{font-size:14px;color:var(--soft);margin-top:16px!important}
+footer{margin-top:96px;border-top:1px solid var(--line);padding:30px 0 44px;text-align:center;font-size:14.5px;color:var(--soft);font-family:"Trebuchet MS","Segoe UI",sans-serif}
+footer a{margin:0 8px}
+@media (max-width:780px){.cards{grid-template-columns:1fr}header.hero{padding-top:44px}section{padding-top:64px}.emblem{width:108px;height:108px}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <img class="emblem" src="img/emblem.png" alt="" width="132" height="132">
+    <p class="over">A calm game of building and light</p>
+    <h1>Lumen Sophia <span>The Road of Lanterns</span></h1>
+    <p class="lead">The road is dark. The lanterns that once lined it have gone out, and the towers of those who built them stand silent. Relight it, lantern by lantern.</p>
+    <p class="pill">In development · Android &amp; PC</p>
+  </div>
+  <div class="shot">
+    <img src="img/hearth.jpg" alt="A small settlement at night: a lit hearth, wooden workshops and a rail line winding through a meadow to a quarry." width="1600" height="1091">
+    <p>Work in progress: a first hearth, a quarry, and the rail between them.</p>
+  </div>
+</header>
+
+<main>
+<section>
+  <div class="wrap">
+    <h2>A forgotten land, waiting for light</h2>
+    <div class="story">
+      <p>You guide a small automaton into a quiet land. You gather wood and stone, raise workshops, lay rails, and one by one the old lanterns burn again.</p>
+      <p>Who built the road? Why did its lights go out? The answers are not told. They are <em>found</em>, in ruins, in sealed doors, and in gems that each hold a saying of the wise.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>What you do</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Build and automate</h3>
+        <p>Start with a single hearth and grow a working factory of rails, wagons and machines. Every place can be solved your own way.</p>
+      </div>
+      <div class="card">
+        <h3>Mend what was lost</h3>
+        <p>Restore the ancient towers and watch their light spread over the land. Each region has its own landscape and its own rule to learn.</p>
+      </div>
+      <div class="card">
+        <h3>Follow the mystery</h3>
+        <p>Strange lights in the distance, ruins off the path, old words half worn away. Nothing points at them. The curious find them.</p>
+      </div>
+    </div>
+    <ul class="facts">
+      <li>No fighting</li>
+      <li>No timers pressing on you</li>
+      <li>No ads</li>
+      <li>Plays fully offline</li>
+      <li>14 languages</li>
+    </ul>
+  </div>
+</section>
+
+<section id="news">
+  <div class="wrap">
+    <div class="news">
+      <h2>Be told when it is ready</h2>
+      <p>The game is still being built. Write one line and you will get a single e-mail on the day it comes out. Nothing else.</p>
+      <a class="btn" href="mailto:lightlogicstudiosofficial@gmail.com?subject=Lumen%20Sophia%3A%20tell%20me%20when%20it%20is%20out">Write to us</a>
+      <p class="small">lightlogicstudiosofficial@gmail.com</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Lumen Sophia: The Road of Lanterns · <a href="../">Light Logic Studios</a></p>
+    <p><a href="privacy.html">Privacy policy</a> · <a href="terms.html">Terms of use</a></p>
+  </div>
+</footer>
+
+</body>
+</html>
