@@ -25,7 +25,11 @@ nav .wrap{display:flex;justify-content:space-between;align-items:center;padding-
 nav a{color:var(--ink);text-decoration:none;font-size:15px;margin-left:26px;opacity:.9}
 nav a:hover{color:var(--gold2)}
 nav .brand{margin:0;font-family:Georgia,serif;font-size:17px;letter-spacing:.04em}
-header.hero{position:relative;text-align:center;padding:120px 0 150px;background:linear-gradient(180deg,rgba(13,21,48,.35) 0%,rgba(13,21,48,.55) 55%,var(--night) 100%),url(img/sky.jpg) center top/cover no-repeat}
+header.hero{position:relative;text-align:center;padding:0 0 70px;background:var(--night)}
+.cover{display:block;width:100%;height:auto;max-height:82vh;object-fit:cover;object-position:left center}
+.hero .wrap{margin-top:-10px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.sub{font-family:Georgia,serif;font-style:italic;color:var(--gold2);font-size:clamp(22px,3vw,32px);margin:34px 0 0}
 .emblem{width:128px;height:128px;margin:0 auto 20px;filter:drop-shadow(0 0 30px rgba(233,185,73,.45))}
 h1{font-size:clamp(40px,7vw,76px);text-shadow:0 2px 24px rgba(0,0,0,.6)}
 h1 small{display:block;font-size:.42em;color:var(--gold2);font-style:italic;margin-top:8px;letter-spacing:.02em}
@@ -69,9 +73,10 @@ footer a{margin:0 8px}
 <nav><div class="wrap"><a class="brand" href="../">Light Logic Studios</a><div><a href="#features">Features</a><a href="#gems">Gems</a><a href="#news">Get notified</a></div></div></nav>
 
 <header class="hero">
+  <img class="cover" src="img/cover.jpg" alt="Lumen Sophia: a quarry, a curving rail line and a lit hearth beside a stone tower at night." width="1774" height="887">
   <div class="wrap">
-    <img class="emblem" src="img/emblem.png" alt="" width="128" height="128">
-    <h1>Lumen Sophia <small>The Road of Lanterns</small></h1>
+    <h1 class="sr">Lumen Sophia: The Road of Lanterns</h1>
+    <p class="sub">The Road of Lanterns</p>
     <p class="tagline">Build. Automate. Light up a lost world.</p>
     <a class="btn" href="#news">Get notified at launch</a>
     <p class="plat">Coming to Android and PC</p>
